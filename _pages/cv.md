@@ -11,10 +11,10 @@ redirect_from:
 ***Experience***
 ------
 * **Software Engineer (AI/ML), Microsoft — Specialized Cloud, Cloud + AI**, Vancouver, BC · Jan 2025 – present
-  * Built the MCP server behind [Microsoft Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools) (VS Code Marketplace, May 2026): 35+ tools let GitHub Copilot agents search, ingest, monitor and render petabyte-scale geospatial (STAC) data, with no engineer in the loop.
-  * Led thermal and low-light image enhancement and super-resolution models for AR/VR devices, from architecture and training to on-device inference; worked with silicon, product and research teams to quantize and optimize them for the Snapdragon X Elite NPU within memory, thermal and power limits.
+  * Key contributor to the MCP server behind [Microsoft Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools) (VS Code Marketplace, May 2026): 35+ tools that let GitHub Copilot agents search, ingest, monitor and render petabyte-scale geospatial (STAC) data with no engineer in the loop.
+  * Developed thermal and low-light image enhancement and super-resolution models for AR/VR devices, from architecture and training to on-device inference, working with silicon, product and research teams to quantize and optimize them for the Snapdragon X Elite NPU within memory, thermal and power limits.
   * Designed the typed tool registry so new tools ship without changing agent orchestration, and made multi-step workflows safe to run unattended (async job tracking, idempotent handlers, retries, scoped credentials, audit logs).
-  * Built a reproducible evaluation harness that benchmarks in-house vision models against published baselines for release validation, and Azure data pipelines that ingest, curate and version multispectral satellite imagery for training.
+  * Set up a reproducible evaluation harness that benchmarks in-house vision models against published baselines for release validation, and Azure data pipelines that ingest, curate and version multispectral satellite imagery for training.
 * **Graduate Research Intern, Microsoft — Mixed Reality**, Mountain View, CA · Jun – Oct 2024
   * Prototyped low-light and thermal super-resolution models for AR/VR hardware; co-authored a SPIE 2025 paper.
 * **Graduate Researcher, AI & Machine Learning, Northwestern University**, Evanston, IL · Sep 2022 – Dec 2024 · Walter P. Murphy and PSED Fellowships
