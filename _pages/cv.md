@@ -10,11 +10,12 @@ redirect_from:
 
 ***Experience***
 ------
-* **Software Engineer (AI/ML), Microsoft — Specialized Cloud, Cloud + AI**, Vancouver, BC · Jan 2025 – present
-  * Key contributor to the MCP server behind [Microsoft Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools) (VS Code Marketplace, May 2026): 35+ tools that let GitHub Copilot agents search, ingest, monitor and render petabyte-scale geospatial (STAC) data with no engineer in the loop.
-  * Developed thermal and low-light image enhancement and super-resolution models for AR/VR devices, from architecture and training to on-device inference, working with silicon, product and research teams to quantize and optimize them for the Snapdragon X Elite NPU within memory, thermal and power limits.
-  * Designed the typed tool registry so new tools ship without changing agent orchestration, and made multi-step workflows safe to run unattended (async job tracking, idempotent handlers, retries, scoped credentials, audit logs).
+* **Software Engineer (AI/ML), Microsoft — Specialized Cloud, Cloud + AI**, Vancouver, BC · Jun 2025 – present
+  * Key contributor to the Model Context Protocol (MCP) server behind [Microsoft Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools) (VS Code Marketplace, May 2026): 35+ tools that let GitHub Copilot agents search, ingest, monitor and render petabyte-scale geospatial (STAC) data with no engineer in the loop.
+  * Designed the typed tool registry (JSON schemas and tool descriptions) so new tools ship without changing agent orchestration, and made multi-step workflows safe to run unattended: guardrails on agent actions, scoped short-lived credentials, async job tracking, idempotent handlers, retries and audit logs.
   * Set up a reproducible evaluation harness that benchmarks in-house vision models against published baselines for release validation, and Azure data pipelines that ingest, curate and version multispectral satellite imagery for training.
+* **Software Engineer (AI/ML), Microsoft — Mixed Reality**, Mountain View, CA · Jan – Jun 2025
+  * Developed thermal and low-light image enhancement and super-resolution models for AR/VR devices, from architecture and training to on-device inference, working with silicon, product and research teams to quantize and optimize them for the Snapdragon X Elite NPU within memory, thermal and power limits.
 * **Graduate Research Intern, Microsoft — Mixed Reality**, Mountain View, CA · Jun – Oct 2024
   * Prototyped low-light and thermal super-resolution models for AR/VR hardware; co-authored a SPIE 2025 paper.
 * **Graduate Researcher, AI & Machine Learning, Northwestern University**, Evanston, IL · Sep 2022 – Dec 2024 · Walter P. Murphy and PSED Fellowships
@@ -32,9 +33,9 @@ redirect_from:
 
 ***Skills***
 ------
+* **Agents & evaluation:** Model Context Protocol (MCP), tool calling, context engineering (typed JSON schemas, tool descriptions), multi-step agent workflows, evaluation harnesses, benchmarks
 * **ML & models:** PyTorch, TensorFlow, Hugging Face (Transformers, PEFT, TRL), LoRA/QLoRA fine-tuning of open foundation models (Mistral, Llama, SmolVLM), vision-language models, Vision Transformers, imitation learning, generative models, graph neural networks, computer vision and perception
 * **On-device & inference:** INT8/INT4 quantization, ONNX Runtime, TensorRT, NVIDIA Jetson Orin, Qualcomm Snapdragon X Elite NPU, KV caching, latency and memory profiling, CUDA and GPU programming
-* **Agents & evaluation:** Model Context Protocol (MCP), tool calling, context engineering (typed JSON schemas, tool descriptions), multi-step agent workflows, evaluation harnesses, benchmarks
 * **Robotics & embedded:** ROS 2, real-time control, RTOS, embedded Linux, drivers (I2C, CAN, SPI, RS-232/485), PCB design
 * **Currently building:** vision-language-action (VLA) manipulation policies with LeRobot (SmolVLA, diffusion policy) on LIBERO/MuJoCo, RL post-training (PPO, GRPO), ROS 2 Nav2/SLAM in Gazebo, JAX/Flax, PyTorch FSDP (multi-GPU)
 * **Languages & tools:** Python, C/C++, Java, Docker, GitHub Actions, Weights & Biases, AI coding agents (GitHub Copilot)
