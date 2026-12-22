@@ -9,7 +9,7 @@ redirect_from:
 ---
 ***About me***
 ------
-I'm Talha Kilic, a **Senior Software Engineer (AI/ML) at Microsoft** in Specialized Cloud, part of the Cloud + AI organization, based in Vancouver, and an electrical engineer by training. My work focuses on **vision-language models, physical AI and on-device ML**.
+I'm Talha Kilic, a **machine learning engineer with 6+ years of industry experience**, now at Microsoft in Specialized Cloud, part of the Cloud + AI organization, based in Vancouver. An electrical engineer by training, I focus on **vision-language models, physical AI and on-device ML**.
 
 At Microsoft I work with colleagues on the MCP server behind the public [Microsoft Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools), which let GitHub Copilot agents search, ingest, monitor and render petabyte-scale geospatial data, and with silicon, product and research teams on thermal and low-light image enhancement and super-resolution models for AR/VR devices, from training to on-device inference on the Snapdragon X Elite NPU.
 
