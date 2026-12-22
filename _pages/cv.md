@@ -8,7 +8,7 @@ redirect_from:
 ---
 ***Experience***
 ------
-* **Senior Software Engineer (AI/ML), Microsoft — Planetary Computer, Azure**, Vancouver, BC · Jan 2025 – present
+* **Senior Software Engineer (AI/ML), Microsoft — Specialized Cloud, Cloud + AI**, Vancouver, BC · Jan 2025 – present
   * Built the MCP server behind [Microsoft Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools) (VS Code Marketplace, May 2026): 35+ tools let GitHub Copilot agents search, ingest, monitor and render petabyte-scale geospatial (STAC) data, with no engineer in the loop.
   * Led thermal and low-light image enhancement and super-resolution models for AR/VR devices, from architecture and training to on-device inference; worked with silicon, product and research teams to quantize and optimize them for the Snapdragon X Elite NPU within memory, thermal and power limits.
   * Designed the typed tool registry so new tools ship without changing agent orchestration, and made multi-step workflows safe to run unattended (async job tracking, idempotent handlers, retries, scoped credentials, audit logs).
