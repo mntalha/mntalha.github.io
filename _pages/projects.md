@@ -1,38 +1,22 @@
 ---
 layout: archive
-title: ""
+title: "Projects"
 permalink: /projects/
 author_profile: true
 ---
+A short selection. Descriptions, code and the full list are on [GitHub](https://github.com/mntalha).
 
+**AI agents and models**
+* [Sidelight](https://github.com/mntalha/Sidelight) — a desktop AI agent for Windows that sees your screen, points at the right control and carries out tasks step by step.
+* [edge-vlm-robot](https://github.com/mntalha/edge-vlm-robot) — a small vision-language model for a fetch robot, optimized for NVIDIA Jetson (LoRA, INT8/INT4, TensorRT, ROS 2).
+* [Transformer](https://mntalha.github.io/transformer-step-by-step/transformer_steps.html) and [Vision Transformer](https://mntalha.github.io/vision-transformer-step-by-step/vit_steps.html) step by step — interactive NumPy walkthroughs.
 
-***<u>Academic Projects History</u>***
-======
+**AI for materials science**
+* [LLM_Atom_Gen](https://github.com/mntalha/LLM_Atom_Gen) — fine-tuned LLMs that generate crystal structures for inverse semiconductor design.
+* [SemiconCLIP](https://github.com/mntalha/SemiconCLIP) — CLIP aligning simulated STEM images of crystals with formula and band-gap text.
+* [Atom_Generation](https://github.com/mntalha/Atom_Generation) — CDVAE crystal generation with a plain-PyTorch data pipeline.
 
-* Detection of COVID-19 from Chest X-Ray Images using Deep Learning Methods (***Deep Learning Course Project*** – 2021)
-* Fake News Detection Analysis using Deep Learning Methods (***Deep Learning Course Project*** - 2021)
-* License Plate Recognition by Image Processing Techniques (***Signal and Image Processing Course Project*** – 2020)
-* Object Detection using Deep Learning Techniques (2020)
-* OTDR System Design Project Supported by Tübitak Bilgem (***Graduation Project*** - 2018)
-* Meniere’s Disease Possible Solutions (***Neural Engineering Course Project*** – 2018)
-* Music Player Application in Java (***Object Oriented Course Project*** – 2018)
-* Breast Cancer Classification with Data Mining (***Data Mining Course Project*** – 2017)
-* Robotic Arm Project (***Electric Machines Course Project*** – 2017)
-* Sound Bass and Sharp Control Circuit Design with MOSFETS (***Electronic 2 Course Project*** – 2017)
-* Responsibility of Relay of Costumer (Middle East and Africa) problems to Correct Employees (***Internship Responsibility*** – 2016)
-* Voice Recognition in MATLAB (***Signal and System Course Project*** – 2016)
-
-***<u>Professional Projects History, Some are Excluded Due to the NDA </u>***
-======
-
-* Low Earth Orbit Satellite System Integration, Focusing on Ground Stations (***SVS Satellite Systems Co.Project*** – 2022)
-* Primary Surveillance Radar System Integration (***SVS Satellite Systems Co.Project*** – 2020)
-* Central Announcement System with Imx6 DualLite (***SVS Satellite Systems Co. Project*** - 2020)
-* Antenna Controller Design and Implementation (***SVS Satellite Systems Co. Project*** – 2020)
-* Pump Cash Register (***Mepsan Petroleum Co. Project*** – 2019)
-* Software and Hardware Integration of Manifold System Design (***Mepsan Petroleum Co. Project*** – 2019)
-* Washer Machines for Cars and Trucks (***Mepsan Petroleum Co. Project*** - 2019)
-* KAYBIS (Kayseri Cycling System) Test Card at Kayseri Ulaşım (***Internship Project*** – 2017)
-* Application that Controls Telescopes in Java Through Serial Port at Tug Tübitak (***Internship Project*** – 2016)
-* Wireless Communication Application that was Client-Server Based in Java at Tug Tübitak (***Internship Project*** – 2016)
-
+**Earlier work**
+* [CXR_Detecter](https://github.com/mntalha/CXR_Detecter) — MS thesis: divergence-based CNN for chest X-ray classification.
+* [Efficient-Weight-Initializer](https://github.com/mntalha/Efficient-Weight-Initializer) — data-aware weight initialization (Sup-Walsh).
+* Industry (2018–2022): LEO satellite-tracking ground station, antenna-controller and RTOS radar-control software (SVS Satellite Systems); C++/Qt point-of-sale software and RS-485 tank-controller firmware (Mepsan Petroleum).

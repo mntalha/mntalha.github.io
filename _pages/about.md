@@ -9,57 +9,10 @@ redirect_from:
 ---
 ***About me***
 ------
-Hello! I am [Muhammed Nur Talha Kilic](https://www.mccormick.northwestern.edu/computer-science/people/phd-students/a-k.html), a second-year AI/ML Ph.D. student in Computer Science at [Northwestern University](https://www.northwestern.edu). I have been conducting research on materials informatics oriented deep generative models advised by [Alok Choudhary](http://www.eecs.northwestern.edu/~choudhar/), [Ankit Agrawal](http://users.eecs.northwestern.edu/~ankitag/index.html), and [Wei-Keng Liao](http://users.eecs.northwestern.edu/~wkliao/), and I am also a member of the research group, the Center for Ultra-Scale Computing and Information Security[(CUCIS)](http://cucis.eecs.northwestern.edu). 
+I'm Talha Kilic, a software engineer at **Microsoft** on the [Planetary Computer](https://planetarycomputer.microsoft.com/) team (Cloud + AI) in Vancouver. I build agent infrastructure: the Planetary Computer **MCP server**, typed tool contracts, asynchronous job handling and guardrails that let AI agents search, ingest, monitor and render geospatial data reliably, without an engineer driving each step. I also built a reproducible evaluation harness for comparing computer-vision models against published baselines.
 
-Prior to joining the Ph.D. program, I spent two years working in the petroleum industry and nearly two years in the satellite industry as an R&D Engineer and Embedded Software Engineer. During this time, I honed my skills in microcontroller, circuit, and PCB design, as well as embedded coding and optimization, which have been invaluable in my academic pursuits.
- 
-I completed his Master's degree in Electronics Engineering from [Istanbul Technical University](https://www.itu.edu.tr/en), where I conducted research on "Classification of Chest X-Rays using Divergence-Based Convolutional Neural Network" as part of the [master thesis](http://mntalha.github.io/files/master_thesis.pdf).
+Before Microsoft, I was an AI/ML graduate researcher at **Northwestern University** in the [CUCIS](http://cucis.eecs.northwestern.edu) group (advisors: Alok Choudhary, Ankit Agrawal, Wei-keng Liao), where I worked on deep-learning surrogates for physics simulations and on generative models and LLMs for materials inverse design. In 2024 I was a graduate research intern at Microsoft, working on thermal and low-light image enhancement and super-resolution for AR/VR hardware.
 
-Currently, My focus is to bridge the gap between AI and materials science by proposing AI-based models to accelerate the creation of new microstructures while minimizing time and cost and prediction algorithms that foresees faults by means of cameras and sensors. 
+Earlier, I spent four years in industry as an embedded and R&D software engineer: satellite-tracking and RTOS radar-control software at SVS Satellite Systems, and C++/Qt point-of-sale software and firmware at Mepsan Petroleum.
 
-***Recent Updates***
-------
-<u>Under Preperation</u> 
-
-***Fellowships and Academic Awards***
------- 
-<u>Under Preperation</u> 
-
-<!-- A data-driven personal website
-======
-Like many other Jekyll-based GitHub Pages templates, academicpages makes you separate the website's content from its form. The content & metadata of your website are in structured markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
-
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over -- just be sure to save the markdown files! Finally, you can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
-
-Getting started
-======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this repository](https://github.com/academicpages/academicpages.github.io) by clicking the "fork" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
-
-Create content & metadata
-------
-For site content, there is one markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
-
-**Markdown generator**
-
-I have also created [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual markdown files that will be properly formatted for the academicpages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the markdown files, then commit and push them to the GitHub repository.
-
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
-
-Example: editing a markdown file for a talk
-![Editing a markdown file for a talk](/images/editing-talk.png)
-
-For more info
-------
-More info about configuring academicpages can be found in [the guide](https://academicpages.github.io/markdown/). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful. -->
+See my [publications](/publications/), [projects](/projects/) and [CV](/cv/), or browse the code on [GitHub](https://github.com/mntalha).
