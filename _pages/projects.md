@@ -4,19 +4,22 @@ title: "Projects"
 permalink: /projects/
 author_profile: true
 ---
-A short selection. Descriptions, code and the full list are on [GitHub](https://github.com/mntalha).
+A short selection. Code and the full list are on [GitHub](https://github.com/mntalha).
 
-**AI agents and models**
+**Physical AI and on-device ML**
+* [edge-vlm-robot](https://github.com/mntalha/edge-vlm-robot) — a vision-language model for a fetch robot on NVIDIA Jetson. A 2.35M-parameter VLM built from scratch (ViT encoder, pixel-shuffle projector, Llama-style decoder with RoPE, GQA, SwiGLU and a KV cache) is the robot's skill planner (navigate, pick, hand over), trained by behaviour cloning from a privileged expert with DART noise; a LoRA path fine-tunes SmolVLM-256M. Deployment: INT8/INT4 weight-only quantization, ONNX export checked against ONNX Runtime in CI, TensorRT engine build and runtime, and memory/latency budgets from Orin Nano to Thor. *In progress:* SmolVLA on LIBERO with LeRobot, RL post-training of the planner (PPO/GRPO), and a ROS 2 node driving Nav2 with SLAM in Gazebo.
+
+**Models from scratch**
+* [Transformer, step by step](https://mntalha.github.io/transformer-step-by-step/transformer_steps.html) and [Vision Transformer, step by step](https://mntalha.github.io/vision-transformer-step-by-step/vit_steps.html) — a GPT-style transformer and a ViT built from scratch in NumPy, with interactive forward, backward and KV-cache walkthroughs.
+
+**AI agents**
 * [Sidelight](https://github.com/mntalha/Sidelight) — a desktop AI agent for Windows that sees your screen, points at the right control and carries out tasks step by step.
-* [edge-vlm-robot](https://github.com/mntalha/edge-vlm-robot) — a small vision-language model for a fetch robot, optimized for NVIDIA Jetson (LoRA, INT8/INT4, TensorRT, ROS 2).
-* [Transformer](https://mntalha.github.io/transformer-step-by-step/transformer_steps.html) and [Vision Transformer](https://mntalha.github.io/vision-transformer-step-by-step/vit_steps.html) step by step — interactive NumPy walkthroughs.
 
 **AI for materials science**
-* [LLM_Atom_Gen](https://github.com/mntalha/LLM_Atom_Gen) — fine-tuned LLMs that generate crystal structures for inverse semiconductor design.
-* [SemiconCLIP](https://github.com/mntalha/SemiconCLIP) — CLIP aligning simulated STEM images of crystals with formula and band-gap text.
+* [LLM_Atom_Gen](https://github.com/mntalha/LLM_Atom_Gen) — open LLMs fine-tuned with 4-bit QLoRA to write crystal structures; ~100,000 candidates narrowed to 6 new semiconductors validated by DFT.
+* [SemiconCLIP](https://github.com/mntalha/SemiconCLIP) — a CLIP-style model aligning simulated STEM images of crystals with formula and band-gap text.
 * [Atom_Generation](https://github.com/mntalha/Atom_Generation) — CDVAE crystal generation with a plain-PyTorch data pipeline.
 
 **Earlier work**
 * [CXR_Detecter](https://github.com/mntalha/CXR_Detecter) — MS thesis: divergence-based CNN for chest X-ray classification.
 * [Efficient-Weight-Initializer](https://github.com/mntalha/Efficient-Weight-Initializer) — data-aware weight initialization (Sup-Walsh).
-* Industry (2018–2022): LEO satellite-tracking ground station, antenna-controller and RTOS radar-control software (SVS Satellite Systems); C++/Qt point-of-sale software and RS-485 tank-controller firmware (Mepsan Petroleum).

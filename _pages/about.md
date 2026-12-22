@@ -9,10 +9,12 @@ redirect_from:
 ---
 ***About me***
 ------
-I'm Talha Kilic, a software engineer at **Microsoft** on the [Planetary Computer](https://planetarycomputer.microsoft.com/) team (Cloud + AI) in Vancouver. I build agent infrastructure: the Planetary Computer **MCP server**, typed tool contracts, asynchronous job handling and guardrails that let AI agents search, ingest, monitor and render geospatial data reliably, without an engineer driving each step. I also built a reproducible evaluation harness for comparing computer-vision models against published baselines.
+I'm Talha Kilic, a **Senior Software Engineer (AI/ML) at Microsoft** on the Planetary Computer team (Azure) in Vancouver, and an electrical engineer by training. I work on **vision-language models, physical AI and on-device ML**.
 
-Before Microsoft, I was an AI/ML graduate researcher at **Northwestern University** in the [CUCIS](http://cucis.eecs.northwestern.edu) group (advisors: Alok Choudhary, Ankit Agrawal, Wei-keng Liao), where I worked on deep-learning surrogates for physics simulations and on generative models and LLMs for materials inverse design. In 2024 I was a graduate research intern at Microsoft, working on thermal and low-light image enhancement and super-resolution for AR/VR hardware.
+At Microsoft I built the MCP server behind the public [Microsoft Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools), which let GitHub Copilot agents search, ingest, monitor and render petabyte-scale geospatial data. I also led thermal and low-light image enhancement and super-resolution models for AR/VR devices, from training to on-device inference on the Snapdragon X Elite NPU.
 
-Earlier, I spent four years in industry as an embedded and R&D software engineer: satellite-tracking and RTOS radar-control software at SVS Satellite Systems, and C++/Qt point-of-sale software and firmware at Mepsan Petroleum.
+Before that I was a graduate ML researcher at **Northwestern University** in the [CUCIS](http://cucis.eecs.northwestern.edu) group (Walter P. Murphy and PSED Fellowships), working on LLMs, generative models and physics surrogates for materials discovery: 18 published papers and 160+ citations. Earlier, I spent four years writing real-time embedded software for satellite antennas, radar and fuel pumps.
+
+I'm now focused on **physical AI**: small VLMs and vision-language-action policies that run on robot hardware such as NVIDIA Jetson (see [edge-vlm-robot](https://github.com/mntalha/edge-vlm-robot)).
 
 See my [publications](/publications/), [projects](/projects/) and [CV](/cv/), or browse the code on [GitHub](https://github.com/mntalha).

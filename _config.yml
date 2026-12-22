@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "M. N. Talha Kilic"
 title_separator          : "-"
 name                     : &name "M. N. Talha Kilic"
-description              : &description "Talha Kilic: software engineer at Microsoft working on AI agents and MCP; AI/ML research in LLMs, VLMs and generative models for materials science."
+description              : &description "Talha Kilic: Senior Software Engineer (AI/ML) at Microsoft working on vision-language models, physical AI and on-device ML."
 url                      : https://mntalha.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "mntalha.github.io"
@@ -57,7 +57,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &twitter
+  username               : &twitter "mtalha_kilic"
 facebook:
   username               :
   app_id                 :
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Talha Kilic"
   avatar           : "profile.jpeg"
-  bio              : "Software Engineer @ Microsoft. AI agents, MCP, LLMs and VLMs."
+  bio              : "Senior Software Engineer (AI/ML) @ Microsoft. Vision-language models, physical AI, on-device ML."
   location         : "Vancouver, BC, Canada"
   employer         : "Microsoft"
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
@@ -109,7 +109,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : #"replacethistwitterhandle"
+  twitter          : "mtalha_kilic"
   vine             :
   weibo            :
   xing             :

@@ -8,32 +8,40 @@ redirect_from:
 ---
 ***Experience***
 ------
-* **Software Engineer, Microsoft — Planetary Computer (Cloud + AI)**, Vancouver, Canada · Jan 2025 – present
-  * Built the Planetary Computer MCP server so agents can search, ingest, monitor and render geospatial data without an engineer driving each step.
-  * Designed a tool registry and typed schemas that keep tool contracts explicit and let new capabilities ship without changing orchestration logic.
-  * Added asynchronous job tracking, idempotent handlers, backoff retries and explicit failure handling for unattended agent workflows.
-  * Implemented agent guardrails, scoped short-lived credentials and structured audit logging so agent actions are traceable.
-  * Built a reproducible computer-vision evaluation harness to compare image models with published baselines for release validation.
-* **Graduate Research Intern, Microsoft**, Mountain View, CA · Jun – Oct 2024
-  * Prototyped and benchmarked thermal and low-light image enhancement and super-resolution for AR/VR hardware.
-* **Graduate Researcher, AI and Machine Learning, Northwestern University**, Chicago, IL · Sep 2022 – Dec 2024
-  * Developed deep-learning surrogates for physics simulations used in materials discovery.
-  * Built conditional generative models for inverse design, creating microstructure images from target optical properties.
-  * Taught C/C++ programming to 100+ students, including software design and code reviews.
+* **Senior Software Engineer (AI/ML), Microsoft — Planetary Computer, Azure**, Vancouver, BC · Jan 2025 – present
+  * Built the MCP server behind [Microsoft Planetary Computer Pro MCP Tools](https://marketplace.visualstudio.com/items?itemName=ms-planetarycomputer.mpc-pro-mcp-tools) (VS Code Marketplace, May 2026): 35+ tools let GitHub Copilot agents search, ingest, monitor and render petabyte-scale geospatial (STAC) data, with no engineer in the loop.
+  * Led thermal and low-light image enhancement and super-resolution models for AR/VR devices, from architecture and training to on-device inference; worked with silicon, product and research teams to quantize and optimize them for the Snapdragon X Elite NPU within memory, thermal and power limits.
+  * Designed the typed tool registry so new tools ship without changing agent orchestration, and made multi-step workflows safe to run unattended (async job tracking, idempotent handlers, retries, scoped credentials, audit logs).
+  * Built a reproducible evaluation harness that benchmarks in-house vision models against published baselines for release validation, and Azure data pipelines that ingest, curate and version multispectral satellite imagery for training.
+* **Graduate Research Intern, Microsoft — Mixed Reality**, Mountain View, CA · Jun – Oct 2024
+  * Prototyped low-light and thermal super-resolution models for AR/VR hardware; co-authored a SPIE 2025 paper.
+* **Graduate Researcher, AI & Machine Learning, Northwestern University**, Evanston, IL · Sep 2022 – Dec 2024 · Walter P. Murphy and PSED Fellowships
+  * Fine-tuned four open LLMs (including TinyLlama and Mistral-7B) with 4-bit QLoRA on three DFT datasets (12 models); the best model generated ~100,000 candidate crystals, which a GNN (ALIGNN) and DFT narrowed to 6 new semiconductors near the convex hull (first author, Digital Discovery 2026).
+  * Built deep-learning surrogates for physics simulations; co-developed a crystal-plasticity finite-element surrogate that runs 29.3× faster without losing accuracy (Scripta Materialia 2025).
+  * Built a conditional generative model (mixture-density-network-backed quantized autoencoder) that generates microstructure images from target optical properties for inverse design (first author, ICMLA 2024).
+  * Co-developed sim-to-real models: neural networks trained on physics simulations of 5,148 crystal phases, then adapted to real microscope data with unsupervised domain adaptation, reaching >90% accuracy on both (J. Phys. Chem. C 2026).
+  * Co-developed multimodal models: an LLM + GNN hybrid for property prediction (Digital Discovery 2025), VLMs that infer atomic structure from microscopy images (ICMLA 2026), and a CLIP-style image-text model.
 * **Embedded Software Engineer, SVS Satellite Systems**, Istanbul, Turkey · 2020 – 2022
-  * Led architecture, task planning and integration of a Low Earth Orbit satellite tracker using TLE orbital data.
-  * Built C/C++/Python antenna-control software and hard real-time RTOS control software for radar systems.
+  * Led architecture and integration of a Low-Earth-Orbit satellite tracker that points antennas using TLE orbital data.
+  * Wrote C/C++ and Python antenna-control software for mobile broadcast vehicles, including low-level drivers for sensors and stepper motors over I2C, CAN, SPI, RS-232/485 and TCP/UDP on i.MX6, LPC3250 and STM32 boards.
+  * Built hard-real-time RTOS firmware for a national primary surveillance radar (State Airports Authority of Turkey) that relays antenna data to the signal-processing unit and answers control commands with near-zero delay.
 * **R&D Software Engineer, Mepsan Petroleum**, Konya, Turkey · 2018 – 2020
-  * Built C++/Qt5 point-of-sale software on Linux; designed firmware and PCBs for an RS-485 tank controller.
-
-***Education***
-------
-* **MS, Computer Science (AI/ML)**, Northwestern University · 2024 · GPA 4.00/4.00 · PSED and Murphy Fellowships
-* **MS, Electronics Engineering**, Istanbul Technical University · 2022 · GPA 3.69/4.00 · thesis: *Classification of chest X-rays using divergence-based CNNs*
-* **BS, Electrical & Electronics Engineering**, Selcuk University · 2018 · GPA 3.49/4.00
+  * Built C++/Qt5 point-of-sale software on embedded Linux for fuel pumps, and designed the firmware and PCB for an RS-485 automatic tank-transfer controller.
 
 ***Skills***
 ------
-Python · C++ · PyTorch · TensorFlow · Azure · Linux · MCP and typed tool schemas · asynchronous jobs · credential scoping · model evaluation and release benchmarking
+* **ML & models:** PyTorch, TensorFlow, Hugging Face (Transformers, PEFT, TRL), LoRA/QLoRA fine-tuning of open foundation models (Mistral, Llama, SmolVLM), vision-language models, Vision Transformers, imitation learning, generative models, graph neural networks, computer vision and perception
+* **On-device & inference:** INT8/INT4 quantization, ONNX Runtime, TensorRT, NVIDIA Jetson Orin, Qualcomm Snapdragon X Elite NPU, KV caching, latency and memory profiling, CUDA and GPU programming
+* **Agents & evaluation:** Model Context Protocol (MCP), tool calling, context engineering (typed JSON schemas, tool descriptions), multi-step agent workflows, evaluation harnesses, benchmarks
+* **Robotics & embedded:** ROS 2, real-time control, RTOS, embedded Linux, drivers (I2C, CAN, SPI, RS-232/485), PCB design
+* **Currently building:** vision-language-action (VLA) manipulation policies with LeRobot (SmolVLA, diffusion policy) on LIBERO/MuJoCo, RL post-training (PPO, GRPO), ROS 2 Nav2/SLAM in Gazebo, JAX/Flax, PyTorch FSDP (multi-GPU)
+* **Languages & tools:** Python, C/C++, Java, Docker, GitHub Actions, Weights & Biases, AI coding agents (GitHub Copilot)
 
-Publications: see [Publications](/publications/).
+***Education***
+------
+* **M.S. Computer Science (AI & ML track)**, Northwestern University, Evanston, IL · May 2024 · GPA 4.00/4.00
+  * Coursework: ML & AI for Robotics, Deep Learning, CUDA, Statistical Language Modeling. C/C++ teaching assistant (100+ students).
+* **M.S. Electronics Engineering**, Istanbul Technical University · Jun 2022 · GPA 3.69/4.00 · thesis: divergence-based CNNs for chest X-ray classification
+* **B.S. Electrical & Electronics Engineering**, Selcuk University · Jun 2018 · 1st place, Line Follower Robot Competition (2016)
+
+Publications and projects are on their own pages: [Publications](/publications/) · [Projects](/projects/).
