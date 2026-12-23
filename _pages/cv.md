@@ -33,10 +33,10 @@ redirect_from:
 
 ***Skills***
 ------
-* **Agents & evaluation:** Model Context Protocol (MCP), tool calling, context engineering (typed JSON schemas, tool descriptions), multi-step agent workflows, evaluation harnesses, benchmarks
+* **On-device & inference:** INT8/INT4 quantization, ONNX Runtime, TensorRT, Qualcomm Snapdragon X Elite NPU (production models), NVIDIA Jetson Orin/Thor (design target: TensorRT build scripts, memory/latency budgets), KV caching, latency and memory profiling, CUDA and GPU programming
+* **Robotics & embedded:** real-time control, RTOS, embedded Linux, drivers (I2C, CAN, SPI, RS-232/485), sensors and stepper motors, PCB design
 * **ML & models:** PyTorch, TensorFlow, Hugging Face (Transformers, PEFT, TRL), LoRA/QLoRA fine-tuning of open foundation models (Mistral, Llama, SmolVLM), vision-language models, Vision Transformers, imitation learning, generative models, graph neural networks, computer vision and perception
-* **On-device & inference:** INT8/INT4 quantization, ONNX Runtime, TensorRT, NVIDIA Jetson Orin, Qualcomm Snapdragon X Elite NPU, KV caching, latency and memory profiling, CUDA and GPU programming
-* **Robotics & embedded:** ROS 2, real-time control, RTOS, embedded Linux, drivers (I2C, CAN, SPI, RS-232/485), PCB design
+* **Agents & evaluation:** Model Context Protocol (MCP), tool calling, context engineering (typed JSON schemas, tool descriptions), multi-step agent workflows, evaluation harnesses, benchmarks
 * **Currently building:** vision-language-action (VLA) manipulation policies with LeRobot (SmolVLA, diffusion policy) on LIBERO/MuJoCo, RL post-training (PPO, GRPO), ROS 2 Nav2/SLAM in Gazebo, JAX/Flax, PyTorch FSDP (multi-GPU)
 * **Languages & tools:** Python, C/C++, Java, Docker, GitHub Actions, Weights & Biases, AI coding agents (GitHub Copilot)
 

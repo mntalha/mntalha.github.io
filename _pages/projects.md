@@ -6,14 +6,15 @@ author_profile: true
 ---
 A short selection. Code and the full list are on [GitHub](https://github.com/mntalha).
 
+**Physical AI and on-device ML**
+* [edge-vlm-robot](https://github.com/mntalha/edge-vlm-robot) — a small vision-language model for a fetch robot, designed for NVIDIA Jetson. A 2.35M-parameter VLM built from scratch (ViT encoder, pixel-shuffle projector, Llama-style decoder with RoPE, GQA, SwiGLU and a KV cache) is the robot's skill planner (navigate, pick, hand over), trained by behaviour cloning from a privileged expert with DART noise; a LoRA path fine-tunes SmolVLM-256M. Deployment path: INT8/INT4 weight-only quantization and ONNX export checked against ONNX Runtime in CI, plus TensorRT engine-build and runtime scripts and memory/latency budgets from Orin Nano to Thor (on-device run in progress). *In progress:* SmolVLA on LIBERO with LeRobot, RL post-training of the planner (PPO/GRPO), and a ROS 2 node driving Nav2 with SLAM in Gazebo.
+* softwire (private, available on request) — a reconfigurable AI inference chip: architecture specification plus an analytical performance, energy and cost simulator calibrated against published GPU and dataflow-chip measurements.
+
 **AI agents**
 * [Sidelight](https://github.com/mntalha/Sidelight) — a desktop AI agent for Windows that sees your screen, points at the right control and carries out tasks step by step, asking before risky actions.
 
 **Models from scratch**
 * [Transformer, step by step](https://mntalha.github.io/transformer-step-by-step/transformer_steps.html) and [Vision Transformer, step by step](https://mntalha.github.io/vision-transformer-step-by-step/vit_steps.html) — a GPT-style transformer and a ViT built from scratch in NumPy, with interactive forward, backward and KV-cache walkthroughs.
-
-**Physical AI and on-device ML**
-* [edge-vlm-robot](https://github.com/mntalha/edge-vlm-robot) — a vision-language model for a fetch robot on NVIDIA Jetson. A 2.35M-parameter VLM built from scratch (ViT encoder, pixel-shuffle projector, Llama-style decoder with RoPE, GQA, SwiGLU and a KV cache) is the robot's skill planner (navigate, pick, hand over), trained by behaviour cloning from a privileged expert with DART noise; a LoRA path fine-tunes SmolVLM-256M. Deployment: INT8/INT4 weight-only quantization, ONNX export checked against ONNX Runtime in CI, TensorRT engine build and runtime, and memory/latency budgets from Orin Nano to Thor. *In progress:* SmolVLA on LIBERO with LeRobot, RL post-training of the planner (PPO/GRPO), and a ROS 2 node driving Nav2 with SLAM in Gazebo.
 
 **AI for materials science**
 * [LLM_Atom_Gen](https://github.com/mntalha/LLM_Atom_Gen) — open LLMs fine-tuned with 4-bit QLoRA to write crystal structures; ~100,000 candidates narrowed to 6 new semiconductors validated by DFT.
