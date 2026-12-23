@@ -12,6 +12,7 @@ A short selection. Code and the full list are on [GitHub](https://github.com/mnt
 
 **AI agents**
 * [Sidelight](https://github.com/mntalha/Sidelight) — a desktop AI agent for Windows that sees your screen, points at the right control and carries out tasks step by step, asking before risky actions.
+* [StudyMap](https://github.com/mntalha/StudyMap) — a desktop study board for ML models: blocks with live tensor-shape checks, nested notes with math, photos and HTML figures, and an AI assistant (GitHub Copilot SDK) that edits the board through its own tools, with undo.
 
 **Models from scratch**
 * [Transformer, step by step](https://mntalha.github.io/transformer-step-by-step/transformer_steps.html) and [Vision Transformer, step by step](https://mntalha.github.io/vision-transformer-step-by-step/vit_steps.html) — a GPT-style transformer and a ViT built from scratch in NumPy, with interactive forward, backward and KV-cache walkthroughs.
